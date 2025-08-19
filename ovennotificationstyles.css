@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: red;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 120vh;
+  overflow: hidden;
+  margin: 0;
+}
+
+.btn {
+  background-color: #ff0000;
+  color: red;
+  font-family: inherit;
+  font-weight: bold;
+  padding: 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:focus {
+  outline: none;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+#Oven {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.Oven {
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 1rem 3rem;
+  margin: 0.6rem;
+}
+
+.Oven.info {
+  color: red;
+}
+
+.Oven.error {
+  color: yellow;
+}
+
+.Oven.success {
+  color: blue;
+}
